@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?fileVersion 4.0.0?><cproject storage_type_id="org.eclipse.cdt.core.XmlProjectDescriptionStorage">
+	<storageModule moduleId="org.eclipse.cdt.core.settings">
+		<cconfiguration id="intel.config.composerxe.exe.debug.1173817330">
+			<storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="intel.config.composerxe.exe.debug.1173817330" moduleId="org.eclipse.cdt.core.settings" name="Debug">
+				<externalSettings>
+					<externalSetting>
+						<entry flags="VALUE_WORKSPACE_PATH" kind="includePath" name="/pcomputing_2015"/>
+						<entry flags="VALUE_WORKSPACE_PATH" kind="libraryPath" name="/pcomputing_2015/Debug"/>
+						<entry flags="RESOLVED" kind="libraryFile" name="pcomputing_2015" srcPrefixMapping="" srcRootPath=""/>
+					</externalSetting>
+				</externalSettings>
+				<extensions>
+					<extension id="org.eclipse.cdt.core.GmakeErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.CWDLocator" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.MakeErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.ICCErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.ELF" point="org.eclipse.cdt.core.BinaryParser"/>
+				</extensions>
+			</storageModule>
+			<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+				<configuration artifactName="${ProjName}" buildArtefactType="org.eclipse.cdt.build.core.buildArtefactType.exe" buildProperties="org.eclipse.cdt.build.core.buildType=org.eclipse.cdt.build.core.buildType.debug,org.eclipse.cdt.build.core.buildArtefactType=org.eclipse.cdt.build.core.buildArtefactType.exe" description="" id="intel.config.composerxe.exe.debug.1173817330" name="Debug" parent="intel.config.composerxe.exe.debug">
+					<folderInfo id="intel.config.composerxe.exe.debug.1173817330." name="/" resourcePath="">
+						<toolChain id="intel.toolchain.composerxe.exe.debug.996661635" name="Intel(R) C++ Compiler XE" superClass="intel.toolchain.composerxe.exe.debug">
+							<targetPlatform id="intel.platform.composerxe.base.954868408" isAbstract="false" name="intel.platform.base" superClass="intel.platform.composerxe.base"/>
+							<builder buildPath="${workspace_loc:/pcomputing_2015}/Debug" id="intel.builder.composerxe.makebuilder.498251430" keepEnvironmentInBuildfile="false" managedBuildOn="true" name="Gnu Make Builder" parallelBuildOn="true" parallelizationNumber="optimal" superClass="intel.builder.composerxe.makebuilder"/>
+							<tool id="intel.tool.archiver.composerxe.base.2135192446" name="Intel Archiver" superClass="intel.tool.archiver.composerxe.base"/>
+							<tool id="intel.tool.cpp.compiler.composerxe.base.1387419065" name="Intel C++ Compiler" superClass="intel.tool.cpp.compiler.composerxe.base">
+								<option defaultValue="true" id="intel.compilestep.general.debug.1634811598" name="Include Debug Information (-g)" superClass="intel.compilestep.general.debug" valueType="boolean"/>
+								<option defaultValue="general.opt.none" id="intel.compilestep.general.optimization2.1985945245" name="Optimization Level" superClass="intel.compilestep.general.optimization2" valueType="enumerated"/>
+								<option id="intel.compilestep.data.OpenMP.951865052" name="Process OpenMP Directives" superClass="intel.compilestep.data.OpenMP" value="openmp.2" valueType="enumerated"/>
+								<option id="intel.compilestep.preprocessor.includedirectories.1202813255" name="Additional Include Directories (-I)" superClass="intel.compilestep.preprocessor.includedirectories" valueType="includePath">
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/eigen3.2.0}&quot;"/>
+									<listOptionValue builtIn="false" value="/usr/include/qt4/Qt/"/>
+									<listOptionValue builtIn="false" value="/usr/include/qt4/"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/coin}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/collision_detection}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/data_io}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/deformable_model}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/headers}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/operation}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/rigid}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/shader}&quot;"/>
+								</option>
+								<option id="intel.compilestep.preprocessor.defsym.1036998919" name="Preprocessor Definitions (-D)" superClass="intel.compilestep.preprocessor.defsym" valueType="definedSymbols">
+									<listOptionValue builtIn="false" value="EIGEN_USE_MKL_ALL"/>
+									<listOptionValue builtIn="false" value="FLOAT"/>
+									<listOptionValue builtIn="false" value="EIGEN_NO_DEBUG"/>
+									<listOptionValue builtIn="false" value="USE_HT"/>
+									<listOptionValue builtIn="false" value="EIGEN_PERMANENTLY_DISABLE_STUPID_WARNINGS"/>
+								</option>
+								<option id="intel.compilestep.perflibs.mkl.1148386165" name="Use Intel(R) Math Kernel Library (-mkl=[arg])" superClass="intel.compilestep.perflibs.mkl" value="perflibs.mkl.parallel" valueType="enumerated"/>
+								<inputType id="intel.cpp.c.compilestep.input.31277681" name="C++ Sources" superClass="intel.cpp.c.compilestep.input"/>
+								<inputType id="intel.cpp.compilestep.input.1774366606" name="C Sources" superClass="intel.cpp.compilestep.input"/>
+							</tool>
+							<tool id="intel.tool.c.compiler.composerxe.base.2144274554" name="Intel C Compiler" superClass="intel.tool.c.compiler.composerxe.base">
+								<option defaultValue="true" id="intel.compilestep.general.debug.769815098" name="Include Debug Information (-g)" superClass="intel.compilestep.general.debug" valueType="boolean"/>
+								<option defaultValue="general.opt.none" id="intel.compilestep.general.optimization2.1561506639" name="Optimization Level" superClass="intel.compilestep.general.optimization2" valueType="enumerated"/>
+								<option id="intel.compilestep.data.OpenMP.946127472" name="Process OpenMP Directives" superClass="intel.compilestep.data.OpenMP" value="openmp.2" valueType="enumerated"/>
+								<option id="intel.compilestep.preprocessor.includedirectories.2001075593" name="Additional Include Directories (-I)" superClass="intel.compilestep.preprocessor.includedirectories" valueType="includePath">
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/eigen3.2.0}&quot;"/>
+									<listOptionValue builtIn="false" value="/usr/include/qt4/Qt/"/>
+									<listOptionValue builtIn="false" value="/usr/include/qt4/"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/coin}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/collision_detection}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/data_io}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/deformable_model}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/headers}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/operation}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/rigid}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/shader}&quot;"/>
+								</option>
+								<option id="intel.compilestep.preprocessor.defsym.38744584" name="Preprocessor Definitions (-D)" superClass="intel.compilestep.preprocessor.defsym" valueType="definedSymbols">
+									<listOptionValue builtIn="false" value="EIGEN_USE_MKL_ALL"/>
+									<listOptionValue builtIn="false" value="FLOAT"/>
+									<listOptionValue builtIn="false" value="EIGEN_NO_DEBUG"/>
+									<listOptionValue builtIn="false" value="USE_HT"/>
+									<listOptionValue builtIn="false" value="EIGEN_PERMANENTLY_DISABLE_STUPID_WARNINGS"/>
+								</option>
+								<option id="intel.compilestep.perflibs.mkl.2098217070" name="Use Intel(R) Math Kernel Library (-mkl=[arg])" superClass="intel.compilestep.perflibs.mkl" value="perflibs.mkl.parallel" valueType="enumerated"/>
+							</tool>
+							<tool id="intel.tool.cpp.linker.composerxe.base.59584996" name="Intel C++ Linker" superClass="intel.tool.cpp.linker.composerxe.base">
+								<option defaultValue="true" id="intel.linkstep.shared.1584433753" name="Shared (-shared)" superClass="intel.linkstep.shared" value="false" valueType="boolean"/>
+								<option id="intel.linkstep.options.OpenMP.2005372753" name="Process OpenMP Directives" superClass="intel.linkstep.options.OpenMP" value="openmp.2" valueType="enumerated"/>
+								<option id="intel.linkstep.libname.279671881" name="Additional Libraries (-l)" superClass="intel.linkstep.libname" valueType="libs">
+									<listOptionValue builtIn="false" value="GL"/>
+									<listOptionValue builtIn="false" value="GLU"/>
+									<listOptionValue builtIn="false" value="GLEW"/>
+									<listOptionValue builtIn="false" value="glut"/>
+									<listOptionValue builtIn="false" value="SoQt"/>
+									<listOptionValue builtIn="false" value="Coin"/>
+									<listOptionValue builtIn="false" value="pthread"/>
+									<listOptionValue builtIn="false" value="mkl_intel_lp64"/>
+								</option>
+								<option id="intel.linkstep.perflibs.mkl.1166836736" name="Use Intel(R) Math Kernel Library (-mkl=[arg])" superClass="intel.linkstep.perflibs.mkl" value="perflibs.mkl.parallel" valueType="enumerated"/>
+								<inputType id="intel.linkstep.input.286403793" superClass="intel.linkstep.input">
+									<additionalInput kind="additionalinputdependency" paths="$(USER_OBJS)"/>
+									<additionalInput kind="additionalinput" paths="$(LIBS)"/>
+								</inputType>
+								<outputType id="intel.linkstep.output.so.2086906136" superClass="intel.linkstep.output.so"/>
+							</tool>
+							<tool id="intel.tool.c.linker.composerxe.base.61508923" name="Intel C Linker" superClass="intel.tool.c.linker.composerxe.base">
+								<option defaultValue="true" id="intel.linkstep.shared.1306101295" name="Shared (-shared)" superClass="intel.linkstep.shared" value="false" valueType="boolean"/>
+								<option id="intel.linkstep.libname.992596388" name="Additional Libraries (-l)" superClass="intel.linkstep.libname" valueType="libs">
+									<listOptionValue builtIn="false" value="GL"/>
+									<listOptionValue builtIn="false" value="GLU"/>
+									<listOptionValue builtIn="false" value="GLEW"/>
+									<listOptionValue builtIn="false" value="glut"/>
+									<listOptionValue builtIn="false" value="SoQt"/>
+									<listOptionValue builtIn="false" value="Coin"/>
+									<listOptionValue builtIn="false" value="pthread"/>
+									<listOptionValue builtIn="false" value="mkl_intel_lp64"/>
+								</option>
+							</tool>
+						</toolChain>
+					</folderInfo>
+					<sourceEntries>
+						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="src"/>
+					</sourceEntries>
+				</configuration>
+			</storageModule>
+			<storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+		</cconfiguration>
+		<cconfiguration id="intel.config.composerxe.exe.release.375365184">
+			<storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="intel.config.composerxe.exe.release.375365184" moduleId="org.eclipse.cdt.core.settings" name="Release">
+				<externalSettings>
+					<externalSetting>
+						<entry flags="VALUE_WORKSPACE_PATH" kind="includePath" name="/pcomputing_2015"/>
+						<entry flags="VALUE_WORKSPACE_PATH" kind="libraryPath" name="/pcomputing_2015/Release"/>
+						<entry flags="RESOLVED" kind="libraryFile" name="pcomputing_2015" srcPrefixMapping="" srcRootPath=""/>
+					</externalSetting>
+				</externalSettings>
+				<extensions>
+					<extension id="org.eclipse.cdt.core.GmakeErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.CWDLocator" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.MakeErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.ICCErrorParser" point="org.eclipse.cdt.core.ErrorParser"/>
+					<extension id="org.eclipse.cdt.core.ELF" point="org.eclipse.cdt.core.BinaryParser"/>
+				</extensions>
+			</storageModule>
+			<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+				<configuration artifactName="${ProjName}" buildArtefactType="org.eclipse.cdt.build.core.buildArtefactType.exe" buildProperties="org.eclipse.cdt.build.core.buildType=org.eclipse.cdt.build.core.buildType.release,org.eclipse.cdt.build.core.buildArtefactType=org.eclipse.cdt.build.core.buildArtefactType.exe" description="" id="intel.config.composerxe.exe.release.375365184" name="Release" parent="intel.config.composerxe.exe.release">
+					<folderInfo id="intel.config.composerxe.exe.release.375365184." name="/" resourcePath="">
+						<toolChain id="intel.toolchain.composerxe.exe.release.108825338" name="Intel(R) C++ Compiler XE" superClass="intel.toolchain.composerxe.exe.release">
+							<targetPlatform id="intel.platform.composerxe.base.603337186" isAbstract="false" name="intel.platform.base" superClass="intel.platform.composerxe.base"/>
+							<builder buildPath="${workspace_loc:/pcomputing_2015}/Release" id="intel.builder.composerxe.makebuilder.89276023" keepEnvironmentInBuildfile="false" managedBuildOn="true" name="Gnu Make Builder" parallelBuildOn="true" parallelizationNumber="optimal" superClass="intel.builder.composerxe.makebuilder"/>
+							<tool id="intel.tool.archiver.composerxe.base.1441217585" name="Intel Archiver" superClass="intel.tool.archiver.composerxe.base"/>
+							<tool id="intel.tool.cpp.compiler.composerxe.base.1745917707" name="Intel C++ Compiler" superClass="intel.tool.cpp.compiler.composerxe.base">
+								<option defaultValue="false" id="intel.compilestep.general.debug.40631672" name="Include Debug Information (-g)" superClass="intel.compilestep.general.debug" valueType="boolean"/>
+								<option defaultValue="general.opt.speed" id="intel.compilestep.general.optimization2.439629881" name="Optimization Level" superClass="intel.compilestep.general.optimization2" value="general.opt.speedHLO" valueType="enumerated"/>
+								<option id="intel.compilestep.data.OpenMP.665614801" name="Process OpenMP Directives" superClass="intel.compilestep.data.OpenMP" value="openmp.2" valueType="enumerated"/>
+								<option id="intel.compilestep.preprocessor.includedirectories.1919919199" name="Additional Include Directories (-I)" superClass="intel.compilestep.preprocessor.includedirectories" valueType="includePath">
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/eigen3.2.0}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;/home/${LOGNAME}/cuda-workspace/cuda_solver_0.3/src/headers&quot;"/>
+									<listOptionValue builtIn="false" value="/usr/include/qt4/Qt/"/>
+									<listOptionValue builtIn="false" value="/usr/include/qt4/"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/coin}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/collision_detection}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/data_io}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/deformable_model}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/headers}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/operation}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/rigid}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/shader}&quot;"/>
+								</option>
+								<option id="intel.compilestep.preprocessor.defsym.1942551470" name="Preprocessor Definitions (-D)" superClass="intel.compilestep.preprocessor.defsym" valueType="definedSymbols">
+									<listOptionValue builtIn="false" value="EIGEN_USE_MKL_ALL"/>
+									<listOptionValue builtIn="false" value="HAPTIC"/>
+									<listOptionValue builtIn="false" value="Shader"/>
+									<listOptionValue builtIn="false" value="GPGPU"/>
+									<listOptionValue builtIn="false" value="FLOAT"/>
+									<listOptionValue builtIn="false" value="EIGEN_NO_DEBUG"/>
+									<listOptionValue builtIn="false" value="USE_HT"/>
+									<listOptionValue builtIn="false" value="EIGEN_PERMANENTLY_DISABLE_STUPID_WARNINGS"/>
+								</option>
+								<option id="intel.compilestep.perflibs.mkl.1330415388" name="Use Intel(R) Math Kernel Library (-mkl=[arg])" superClass="intel.compilestep.perflibs.mkl" value="perflibs.mkl.parallel" valueType="enumerated"/>
+								<option id="intel.compilestep.optimization.optprefetch.65423865" name="Enable Prefetch Insertion (-opt-prefetch[=n])" superClass="intel.compilestep.optimization.optprefetch" value="optprefetch.three" valueType="enumerated"/>
+								<option id="intel.compilestep.optimization.ipo.513491416" name="Enable Whole Program Optimization (-ipo)" superClass="intel.compilestep.optimization.ipo" value="false" valueType="boolean"/>
+								<option id="intel.compilestep.optimization.parallel.1084747246" name="Parallelization (-parallel)" superClass="intel.compilestep.optimization.parallel" value="false" valueType="boolean"/>
+								<option id="intel.compilestep.cg.useintelextensions.508523844" name="Add Processor-Optimized Code Path" superClass="intel.compilestep.cg.useintelextensions" value="intel.cg.avxi" valueType="enumerated"/>
+								<option id="intel.compilestep.cg.reqintelextensions.633051396" name="Intel(R) Processor-Specific Optimization" superClass="intel.compilestep.cg.reqintelextensions" value="intel.cg.reqhost" valueType="enumerated"/>
+								<inputType id="intel.cpp.c.compilestep.input.1778025369" name="C++ Sources" superClass="intel.cpp.c.compilestep.input"/>
+								<inputType id="intel.cpp.compilestep.input.1154860893" name="C Sources" superClass="intel.cpp.compilestep.input"/>
+							</tool>
+							<tool id="intel.tool.c.compiler.composerxe.base.1248056143" name="Intel C Compiler" superClass="intel.tool.c.compiler.composerxe.base">
+								<option defaultValue="false" id="intel.compilestep.general.debug.453050385" name="Include Debug Information (-g)" superClass="intel.compilestep.general.debug" valueType="boolean"/>
+								<option defaultValue="general.opt.speed" id="intel.compilestep.general.optimization2.1856216207" name="Optimization Level" superClass="intel.compilestep.general.optimization2" valueType="enumerated"/>
+								<option id="intel.compilestep.data.OpenMP.1046698075" name="Process OpenMP Directives" superClass="intel.compilestep.data.OpenMP" value="openmp.2" valueType="enumerated"/>
+								<option id="intel.compilestep.preprocessor.includedirectories.1449066215" name="Additional Include Directories (-I)" superClass="intel.compilestep.preprocessor.includedirectories" valueType="includePath">
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/eigen3.2.0}&quot;"/>
+									<listOptionValue builtIn="false" value="/usr/include/qt4/Qt/"/>
+									<listOptionValue builtIn="false" value="/usr/include/qt4/"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/coin}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/collision_detection}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/data_io}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/deformable_model}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/headers}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/operation}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/rigid}&quot;"/>
+									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/src/shader}&quot;"/>
+								</option>
+								<option id="intel.compilestep.preprocessor.defsym.775261281" name="Preprocessor Definitions (-D)" superClass="intel.compilestep.preprocessor.defsym" valueType="definedSymbols">
+									<listOptionValue builtIn="false" value="EIGEN_USE_MKL_ALL"/>
+									<listOptionValue builtIn="false" value="FLOAT"/>
+									<listOptionValue builtIn="false" value="EIGEN_NO_DEBUG"/>
+									<listOptionValue builtIn="false" value="USE_HT"/>
+									<listOptionValue builtIn="false" value="EIGEN_PERMANENTLY_DISABLE_STUPID_WARNINGS"/>
+								</option>
+								<option id="intel.compilestep.perflibs.mkl.1768940642" name="Use Intel(R) Math Kernel Library (-mkl=[arg])" superClass="intel.compilestep.perflibs.mkl" value="perflibs.mkl.parallel" valueType="enumerated"/>
+							</tool>
+							<tool id="intel.tool.cpp.linker.composerxe.base.1255246266" name="Intel C++ Linker" superClass="intel.tool.cpp.linker.composerxe.base">
+								<option defaultValue="true" id="intel.linkstep.shared.531140149" name="Shared (-shared)" superClass="intel.linkstep.shared" value="false" valueType="boolean"/>
+								<option id="intel.linkstep.libname.79039349" name="Additional Libraries (-l)" superClass="intel.linkstep.libname" valueType="libs">
+									<listOptionValue builtIn="false" value="GL"/>
+									<listOptionValue builtIn="false" value="cusparse"/>
+									<listOptionValue builtIn="false" value="cuda_solver"/>
+									<listOptionValue builtIn="false" value="GLU"/>
+									<listOptionValue builtIn="false" value="GLEW"/>
+									<listOptionValue builtIn="false" value="glut"/>
+									<listOptionValue builtIn="false" value="SoQt"/>
+									<listOptionValue builtIn="false" value="Coin"/>
+									<listOptionValue builtIn="false" value="cuda"/>
+									<listOptionValue builtIn="false" value="cublas"/>
+									<listOptionValue builtIn="false" value="pthread"/>
+									<listOptionValue builtIn="false" value="mkl_intel_lp64"/>
+								</option>
+								<option id="intel.linkstep.options.OpenMP.277774627" name="Process OpenMP Directives" superClass="intel.linkstep.options.OpenMP" value="openmp.2" valueType="enumerated"/>
+								<option id="intel.linkstep.parallel.811690298" name="Parallelization (-parallel)" superClass="intel.linkstep.parallel" value="false" valueType="boolean"/>
+								<option id="intel.linkstep.perflibs.mkl.1089096962" name="Use Intel(R) Math Kernel Library (-mkl=[arg])" superClass="intel.linkstep.perflibs.mkl" value="perflibs.mkl.parallel" valueType="enumerated"/>
+								<option id="intel.linkstep.libpath.1498672096" name="Search Directory for Libraries (-L)" superClass="intel.linkstep.libpath" valueType="stringList">
+									<listOptionValue builtIn="false" value="&quot;/home/${LOGNAME}/cuda-workspace/cuda_solver_0.3/Release&quot;"/>
+									<listOptionValue builtIn="false" value="/usr/local/cuda-7.0/targets/x86_64-linux/lib/"/>
+								</option>
+								<inputType id="intel.linkstep.input.161357499" superClass="intel.linkstep.input">
+									<additionalInput kind="additionalinputdependency" paths="$(USER_OBJS)"/>
+									<additionalInput kind="additionalinput" paths="$(LIBS)"/>
+								</inputType>
+							</tool>
+							<tool id="intel.tool.c.linker.composerxe.base.1249211677" name="Intel C Linker" superClass="intel.tool.c.linker.composerxe.base">
+								<option defaultValue="true" id="intel.linkstep.shared.667532307" name="Shared (-shared)" superClass="intel.linkstep.shared" value="false" valueType="boolean"/>
+								<option id="intel.linkstep.libname.1289310831" name="Additional Libraries (-l)" superClass="intel.linkstep.libname" valueType="libs">
+									<listOptionValue builtIn="false" value="GL"/>
+									<listOptionValue builtIn="false" value="GLU"/>
+									<listOptionValue builtIn="false" value="GLEW"/>
+									<listOptionValue builtIn="false" value="glut"/>
+									<listOptionValue builtIn="false" value="SoQt"/>
+									<listOptionValue builtIn="false" value="Coin"/>
+									<listOptionValue builtIn="false" value="pthread"/>
+									<listOptionValue builtIn="false" value="mkl_intel_lp64"/>
+								</option>
+							</tool>
+						</toolChain>
+					</folderInfo>
+					<sourceEntries>
+						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="src"/>
+					</sourceEntries>
+				</configuration>
+			</storageModule>
+			<storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+		</cconfiguration>
+	</storageModule>
+	<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+		<project id="pcomputing_2015.intel.target.composerxe.exe.1156051020" name="Executable" projectType="intel.target.composerxe.exe"/>
+	</storageModule>
+	<storageModule moduleId="org.eclipse.cdt.core.LanguageSettingsProviders"/>
+	<storageModule moduleId="refreshScope" versionNumber="2">
+		<configuration configurationName="Release">
+			<resource resourceType="PROJECT" workspacePath="/pcomputing_2015"/>
+		</configuration>
+		<configuration configurationName="Multiple configurations">
+			<resource resourceType="PROJECT" workspacePath="/pcomputing_2015"/>
+		</configuration>
+		<configuration configurationName="Debug">
+			<resource resourceType="PROJECT" workspacePath="/pcomputing_2015"/>
+		</configuration>
+	</storageModule>
+	<storageModule moduleId="scannerConfiguration">
+		<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId=""/>
+		<scannerConfigBuildInfo instanceId="intel.config.composerxe.exe.debug.1173817330;intel.config.composerxe.exe.debug.1173817330.;intel.tool.cpp.compiler.composerxe.base.1387419065;intel.cpp.compilestep.input.1774366606">
+			<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId="com.intel.compiler.cdt.managedbuilder.core.ICCManagedMakePerProjectProfile"/>
+		</scannerConfigBuildInfo>
+		<scannerConfigBuildInfo instanceId="intel.config.composerxe.exe.debug.1173817330;intel.config.composerxe.exe.debug.1173817330.;intel.tool.cpp.compiler.composerxe.base.1387419065;intel.cpp.c.compilestep.input.31277681">
+			<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId="com.intel.compiler.cdt.managedbuilder.core.ICCManagedMakePerProjectProfile"/>
+		</scannerConfigBuildInfo>
+		<scannerConfigBuildInfo instanceId="intel.config.composerxe.exe.release.375365184;intel.config.composerxe.exe.release.375365184.;intel.tool.cpp.compiler.composerxe.base.1745917707;intel.cpp.c.compilestep.input.1778025369">
+			<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId="com.intel.compiler.cdt.managedbuilder.core.ICCManagedMakePerProjectProfile"/>
+		</scannerConfigBuildInfo>
+		<scannerConfigBuildInfo instanceId="intel.config.composerxe.exe.release.375365184;intel.config.composerxe.exe.release.375365184.;intel.tool.cpp.compiler.composerxe.base.1745917707;intel.cpp.compilestep.input.1154860893">
+			<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId="com.intel.compiler.cdt.managedbuilder.core.ICCManagedMakePerProjectProfile"/>
+		</scannerConfigBuildInfo>
+	</storageModule>
+	<storageModule moduleId="org.eclipse.cdt.internal.ui.text.commentOwnerProjectMappings"/>
+</cproject>

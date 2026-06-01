@@ -1,0 +1,44 @@
+# Local agent/runtime metadata
+.git/
+.agents/
+.codex/
+
+# Build outputs
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Legacy generated build trees
+pcomputing_NDA_DEMO2015/Debug/
+pcomputing_NDA_DEMO2015/Release/
+
+# Object, dependency, and binary artifacts
+*.o
+*.obj
+*.d
+*.a
+*.so
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.manifest
+
+# Visual Studio generated files from archived/original projects
+*.sdf
+*.opensdf
+*.suo
+*.user
+*.ipch
+*.tlog
+*.lastbuildstate
+
+# Original archives and extracted Windows-side legacy project artifacts
+orig/
+
+# Editor and OS noise
+*~
+.DS_Store
